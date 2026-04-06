@@ -1,0 +1,36 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #1a0e00;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar oscura */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1a0e00;
+}
+::-webkit-scrollbar-thumb {
+  background: #5a2a00;
+  border-radius: 2px;
+}
+
+/* Evitar selección de texto en botones */
+button, select {
+  -webkit-user-select: none;
+  user-select: none;
+}
